@@ -80,6 +80,10 @@
 
 这里的共享账号是多人公用的普通外区账号,**不保证买过小火箭**。只是为了在 App Store 装小火箭,用已经买过小火箭的独享账号更省事:[桃子出海 · 已购小火箭的美区独享 Apple ID](https://www.taozi277.com/item-id-553),一人一号,密码自己改。
 
+## 下载好 ChatGPT、Claude,想开会员?
+
+用外区账号下载 ChatGPT、Claude、Gemini 这类 App 只是第一步:App 本身免费,Plus、Pro 这些会员要另外开通,还得有海外付款方式。不想自己折腾付款的话,[桃子出海 · AI 会员与账号](https://www.taozi277.com/aishop) 提供 ChatGPT、Claude、Gemini、Grok 的会员充值与成品账号,人工核单发货,每一款能做什么、怎么售后都写在商品页。
+
 ## 用共享 Apple ID 之前要知道的事
 
 ### 1. 只登「媒体与购买项目」(App Store),不登「设置」顶部的 Apple 账户
@@ -120,6 +124,7 @@ App 和各项媒体服务的提供情况因国家或地区而不同 [7]。先在
 
 - [桃子ID指南 · 免费共享账号(完整账号在这里)](https://www.taozi55.com/gongxiang/):每小时更新,点一下复制。
 - [桃子出海 · 苹果ID自助下单](https://www.taozi277.com/idshop):美区、港区、日区等地区的独享账号,付款后自动发货。
+- [桃子出海 · AI 会员与账号](https://www.taozi277.com/aishop):ChatGPT、Claude、Gemini、Grok 会员充值与成品账号,人工发货。
 - [海外账号自助商城怎么选](https://github.com/chuhaiid/how-to-choose-overseas-account-shop):买独享账号前要核对的项目清单。
 - [出海ID指南](https://chuhaiid.github.io/):Apple ID、Telegram、Gmail 等海外账号的使用参考。
 
